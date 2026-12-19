@@ -51,7 +51,7 @@ Information Technology undergraduate building full-stack web applications with R
 ## Contribution Activity · 2026
 
 <div align="center">
-  <img src="./assets/track.svg" alt="Contribution calendar for @tridipdas357-design in 2026: 272 contributions across 50 active days" width="100%" />
+  <img src="./assets/track.svg" alt="Contribution calendar for @tridipdas357-design in 2026: 273 contributions across 50 active days" width="100%" />
 </div>
 
 <br />
