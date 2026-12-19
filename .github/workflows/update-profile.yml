@@ -1,0 +1,43 @@
+name: Update profile README
+
+on:
+  schedule:
+    - cron: '17 1 * * *' # daily, 06:47 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'server/**'
+      - 'scripts/**'
+      - 'src/config/**'
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci --legacy-peer-deps
+
+      - name: Regenerate README and SVG assets
+        env:
+          # Add a fine-grained PAT named PROFILE_TOKEN (read-only: "Read access to metadata" + your public repos
+          # + "Read user profile") to get the full contribution calendar. The default token still works for public data.
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+        run: npm run build:readme
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets data/snapshot.json
+          git diff --staged --quiet || git commit -m "chore: refresh profile README"
+          git push

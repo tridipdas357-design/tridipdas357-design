@@ -1,0 +1,6 @@
+{
+  "name": "The Contribution Express",
+  "description": "An interactive railway-themed GitHub profile for Tridip Das where every commit is a mile and every day is an illuminated station.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

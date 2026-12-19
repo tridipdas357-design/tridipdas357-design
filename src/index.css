@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", "Arial Narrow", system-ui, sans-serif;
+  --font-sans: "Barlow", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-rail-night: #090e1a;
+  --color-rail-surface: #0f1729;
+  --color-rail-elevated: #162038;
+  --color-rail-border: #243354;
+  --color-rail-crimson: #e85d4a;
+  --color-rail-crimson-hover: #f27665;
+  --color-rail-teal: #38c6b0;
+  --color-rail-cobalt: #4da8da;
+  --color-rail-copper: #f4a261;
+  --color-rail-ivory: #f1f5fa;
+  --color-rail-muted: #93a4be;
+  --color-rail-linen: #f5f3ee;
+  --color-rail-navy-ink: #101e38;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #090e1a;
+    color: #f1f5fa;
+    font-family: var(--font-sans);
+  }
+
+  /* Barlow Condensed is drawn tight already: open the tracking slightly and keep headings balanced. */
+  .font-display {
+    letter-spacing: 0.01em;
+    font-kerning: normal;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid #e85d4a;
+    outline-offset: 3px;
+  }
+
+  body {
+    overflow-x: hidden;
+    font-size: 1.0625rem;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    background-color: #090e1a;
+    color: #f1f5fa;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.rail-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.4'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+}
+
+.track-scroll::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+
+.track-scroll::-webkit-scrollbar-track {
+  background: #0b1222;
+  border-top: 1px solid rgba(241, 245, 250, 0.08);
+  border-bottom: 1px solid rgba(241, 245, 250, 0.08);
+}
+
+.track-scroll::-webkit-scrollbar-thumb {
+  background: linear-gradient(90deg, #1f3257 0%, #2d497a 50%, #1f3257 100%);
+  border-radius: 2px;
+  border: 2px solid #0b1222;
+}
+
+.track-scroll::-webkit-scrollbar-thumb:hover {
+  background: #e85d4a;
+}
+
+/* Crisp Architectural Linen ticket stock */
+.ticket-surface {
+  background-color: #f5f3ee;
+  color: #101e38;
+  background-image:
+    radial-gradient(circle at 18% 12%, rgba(255, 255, 255, 0.65), transparent 55%),
+    radial-gradient(circle at 85% 90%, rgba(77, 168, 218, 0.1), transparent 52%);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
