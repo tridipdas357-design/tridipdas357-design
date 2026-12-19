@@ -42,6 +42,7 @@ Information Technology undergraduate building full-stack web applications with R
 | [**quickbite**](https://github.com/tridipdas357-design/quickbite) | JavaScript project | JavaScript | 0 |
 | [**portfolio**](https://github.com/tridipdas357-design/portfolio) | CSS project | CSS | 0 |
 | [**weather**](https://github.com/tridipdas357-design/weather) | JavaScript project | JavaScript | 0 |
+| [**backend**](https://github.com/tridipdas357-design/backend) | practice | JavaScript | 0 |
 
 <sub>Newest activity first. Every project lives on the <a href="https://github.com/tridipdas357-design?tab=repositories">repositories tab</a>.</sub>
 
@@ -50,7 +51,7 @@ Information Technology undergraduate building full-stack web applications with R
 ## Contribution Activity · 2026
 
 <div align="center">
-  <img src="./assets/track.svg" alt="Contribution calendar for @tridipdas357-design in 2026: 271 contributions across 50 active days" width="100%" />
+  <img src="./assets/track.svg" alt="Contribution calendar for @tridipdas357-design in 2026: 272 contributions across 50 active days" width="100%" />
 </div>
 
 <br />
