@@ -905,46 +905,52 @@ export const DEFAULT_STACK: StackGroup[] = [
 ];
 
 export function renderStackSvg(groups: StackGroup[] = DEFAULT_STACK): string {
-  const colW = 232;
   const left = 36;
+  const panelW = 448;
+  const panelH = 130;
+  const gapX = 32;
+  const gapY = 18;
+  const panelTop = 90;
   const chipH = 26;
-  const gap = 8;
-  const charW = 6.4; // IBM Plex Mono @ 10.5px ≈ 6.3px advance
-  let maxBottom = 0;
+  const chipGap = 8;
 
-  const cols = groups
-    .map((g, ci) => {
-      const x0 = left + ci * (colW + 8);
-      let cx = 0;
-      let cy = 0;
+  const panels = groups
+    .map((g, index) => {
+      const row = Math.floor(index / 2);
+      const col = index % 2;
+      const x = left + col * (panelW + gapX);
+      const y = panelTop + row * (panelH + gapY);
+      let cx = 18;
+      let cy = 54;
       const chips = g.items
         .map((it) => {
-          const w = Math.round(it.label.length * charW + 36);
-          if (cx + w > colW - 12) {
-            cx = 0;
-            cy += chipH + gap;
+          const w = Math.round(it.label.length * 6.2 + 40);
+          if (cx + w > panelW - 18) {
+            cx = 18;
+            cy += chipH + chipGap;
           }
-          const px = x0 + cx;
-          const py = 112 + cy;
-          cx += w + gap;
-          maxBottom = Math.max(maxBottom, py + chipH);
-          const dot = it.learning
-            ? `<circle cx="${px + 13}" cy="${py + chipH / 2}" r="3.2" fill="none" stroke="#F4A261" stroke-width="1.4"/>`
-            : `<circle cx="${px + 13}" cy="${py + chipH / 2}" r="3.2" fill="${g.accent}"/>`;
-          return `<rect x="${px}" y="${py}" width="${w}" height="${chipH}" rx="5" fill="#101A30" stroke="#243354"/>
-    ${dot}
-    <text x="${px + 24}" y="${py + 17}" class="mono" font-size="10.5" font-weight="500" fill="#DCE8F8">${escapeXml(it.label)}</text>`;
+          const px = x + cx;
+          const py = y + cy;
+          cx += w + chipGap;
+          const indicator = it.learning
+            ? `<circle cx="${px + 12}" cy="${py + chipH / 2}" r="3" fill="#0B1325" stroke="#F4A261" stroke-width="1.4"/>`
+            : `<circle cx="${px + 12}" cy="${py + chipH / 2}" r="3" fill="${g.accent}"/>`;
+          return `<rect x="${px}" y="${py}" width="${w}" height="${chipH}" rx="13" fill="#101A30" stroke="#2C3D60"/>
+    ${indicator}
+    <text x="${px + 23}" y="${py + 17}" class="mono" font-size="9.8" font-weight="500" fill="#DCE8F8">${escapeXml(it.label)}</text>`;
         })
         .join('\n    ');
       return `<g>
-    <rect x="${x0}" y="78" width="28" height="3" fill="${g.accent}"/>
-    <text x="${x0}" y="100" class="mono" font-size="10" font-weight="600" fill="${g.accent}" letter-spacing="1.6">${escapeXml(g.title)}</text>
+    <rect x="${x}" y="${y}" width="${panelW}" height="${panelH}" rx="10" fill="#0E1729" stroke="#243354"/>
+    <rect x="${x}" y="${y}" width="4" height="${panelH}" rx="2" fill="${g.accent}"/>
+    <text x="${x + 18}" y="${y + 25}" class="mono" font-size="10" font-weight="700" fill="${g.accent}" letter-spacing="1.5">${escapeXml(g.title)}</text>
+    <rect x="${x + 18}" y="${y + 35}" width="${panelW - 36}" height="1" fill="#243354"/>
     ${chips}
   </g>`;
     })
     .join('\n  ');
 
-  const height = Math.max(236, maxBottom + 56);
+  const height = 394;
   return `<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="${height}" viewBox="0 0 1000 ${height}" role="img" aria-label="Toolkit: languages, frontend, backend and workflow tools">
   <defs>
     <style>
@@ -957,11 +963,16 @@ export function renderStackSvg(groups: StackGroup[] = DEFAULT_STACK): string {
   <rect x="0.75" y="0.75" width="998.5" height="${height - 1.5}" rx="9.5" fill="none" stroke="#243354" stroke-width="1.2"/>
   <rect x="0" y="0" width="1000" height="3" rx="1.5" fill="#E85D4A"/>
 
-  <text x="36" y="34" class="mono" font-size="10" font-weight="600" fill="#E85D4A" letter-spacing="1.8">LOCOMOTIVE TOOLKIT</text>
-  <text x="36" y="62" class="disp" font-size="24" font-weight="700" fill="#F1F5FA">What powers the engine</text>
-  ${cols}
+  <g transform="translate(36 29)">
+    <rect width="28" height="28" rx="6" fill="#E85D4A"/>
+    <path d="M8 19V10h12v9M11 10V7h6v3M7 19h14" fill="none" stroke="#0B1325" stroke-width="1.8" stroke-linejoin="round"/>
+  </g>
+  <text x="78" y="40" class="mono" font-size="10" font-weight="700" fill="#E85D4A" letter-spacing="1.8">LOCOMOTIVE TOOLKIT</text>
+  <text x="78" y="67" class="disp" font-size="25" font-weight="700" fill="#F1F5FA">What powers the engine</text>
+  <text x="964" y="40" class="mono" font-size="9" fill="#93A4BE" text-anchor="end">SYSTEMS  /  STACK</text>
+  ${panels}
 
-  <g transform="translate(36, ${height - 26})">
+  <g transform="translate(36, ${height - 19})">
     <circle cx="4" cy="-3" r="3.2" fill="#93A4BE"/>
     <text x="14" y="0" class="mono" font-size="9.5" fill="#93A4BE">IN REGULAR USE</text>
     <circle cx="140" cy="-3" r="3.2" fill="none" stroke="#F4A261" stroke-width="1.4"/>
