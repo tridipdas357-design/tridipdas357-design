@@ -28,7 +28,7 @@
         "description": "GitHub profile README",
         "htmlUrl": "https://github.com/tridipdas357-design/tridipdas357-design",
         "homepage": null,
-        "language": "JavaScript",
+        "language": "TypeScript",
         "stargazersCount": 0,
         "forksCount": 0,
         "watchersCount": 0,
@@ -37,8 +37,8 @@
         "fork": false,
         "archived": false,
         "createdAt": "2026-10-26T16:31:01Z",
-        "updatedAt": "2026-12-19T19:20:02Z",
-        "pushedAt": "2026-12-19T20:17:05Z",
+        "updatedAt": "2026-12-19T21:12:55Z",
+        "pushedAt": "2026-12-19T20:17:32Z",
         "line": "FULL STACK EXPRESS"
       },
       {
@@ -227,8 +227,8 @@
     "languages": [
       {
         "language": "JavaScript",
-        "count": 6,
-        "percentage": 67,
+        "count": 5,
+        "percentage": 56,
         "color": "#F4A261"
       },
       {
@@ -236,6 +236,12 @@
         "count": 2,
         "percentage": 22,
         "color": "#F08C5A"
+      },
+      {
+        "language": "TypeScript",
+        "count": 1,
+        "percentage": 11,
+        "color": "#38C6B0"
       },
       {
         "language": "CSS",
@@ -3174,7 +3180,7 @@
       "total": 273,
       "activeDays": 50,
       "longestStreak": 11,
-      "currentStreak": 4,
+      "currentStreak": 5,
       "peakDay": {
         "date": "2026-10-29",
         "count": 17
