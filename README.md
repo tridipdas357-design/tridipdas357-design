@@ -37,12 +37,12 @@ Information Technology undergraduate building full-stack web applications with R
 
 | Project | What it is | Language | ★ |
 | :-- | :-- | :-- | :-: |
+| [**TechMas**](https://github.com/tridipdas357-design/TechMas) | Code project | — | 0 |
 | [**MediVault**](https://github.com/tridipdas357-design/MediVault) | Medical records manager — React front end, Spring Boot backend in progress | Java | 0 |
 | [**student-managemant-backend**](https://github.com/tridipdas357-design/student-managemant-backend) | Java project | Java | 0 |
 | [**quickbite**](https://github.com/tridipdas357-design/quickbite) | JavaScript project | JavaScript | 0 |
 | [**portfolio**](https://github.com/tridipdas357-design/portfolio) | CSS project | CSS | 0 |
 | [**weather**](https://github.com/tridipdas357-design/weather) | JavaScript project | JavaScript | 0 |
-| [**backend**](https://github.com/tridipdas357-design/backend) | practice | JavaScript | 0 |
 
 <sub>Newest activity first. Every project lives on the <a href="https://github.com/tridipdas357-design?tab=repositories">repositories tab</a>.</sub>
 
@@ -51,7 +51,7 @@ Information Technology undergraduate building full-stack web applications with R
 ## Contribution Activity · 2026
 
 <div align="center">
-  <img src="./assets/track.svg" alt="Contribution calendar for @tridipdas357-design in 2026: 285 contributions across 53 active days" width="100%" />
+  <img src="./assets/track.svg" alt="Contribution calendar for @tridipdas357-design in 2026: 295 contributions across 54 active days" width="100%" />
 </div>
 
 <br />
@@ -94,6 +94,6 @@ Information Technology undergraduate building full-stack web applications with R
 
 <img src="./assets/footer.svg" alt="The journey never ends" width="100%" />
 
-<sub>Charts regenerate automatically every day with GitHub Actions · last run 2026-12-23</sub>
+<sub>Charts regenerate automatically every day with GitHub Actions · last run 2026-12-24</sub>
 
 </div>
