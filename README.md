@@ -1,5 +1,28 @@
-# 💫 About Me:
-🔭 **I’m currently working on:** Building backend projects with Node.js, Express, MongoDB and exploring scalable system design.<br><br>👯 **I’m looking to collaborate on:** Open-source projects, hackathons, and innovative full-stack applications.<br><br>🤝 **I’m looking for help with:** Backend architecture, system design, competitive programming, and contributing to large-scale open-source projects.<br><br>🌱 **I’m currently learning:** Data Structures & Algorithms, Competitive Programming, Backend Development, and Authentication & Authorization.<br><br>💬 **Ask me about:** C++, DSA, JavaScript, React, Node.js, Express, MongoDB, and building APIs.<br><br>⚡ **Fun fact:** I love turning ideas into projects, solving coding challenges, and making my GitHub contribution graph look like a train journey! 🚂
+<div align="center">
+
+# 👋 Hey, I’m Tridip Das!
+
+### Backend Developer · Full-Stack Explorer · Problem Solver
+
+*Building APIs, solving DSA challenges, and turning ideas into working projects.*
+
+**Scroll down to explore my tech stack, watch my contribution snake, and see my GitHub activity!** ↓
+
+</div>
+
+## 💫 About Me
+
+🔭 **Currently building** backend projects with Node.js, Express, and MongoDB while exploring scalable system design.
+
+🌱 **Currently learning** data structures and algorithms, competitive programming, backend development, and authentication & authorization.
+
+👯 **Open to collaborating** on open-source projects, hackathons, and innovative full-stack applications.
+
+🤝 **Looking to learn from others** about backend architecture, system design, and contributing to large open-source projects.
+
+💬 **Ask me about** C++, DSA, JavaScript, React, Node.js, Express, MongoDB, and building APIs.
+
+🚂 **Fun fact** I love coding challenges and giving my GitHub contribution graph a train-journey theme!
 
 
 ## 🌐 Socials:
