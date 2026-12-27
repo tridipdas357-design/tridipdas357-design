@@ -1,5 +1,5 @@
 /**
- * Regenerates README.md and every SVG in /assets.
+ * Regenerates the SVG assets while preserving the hand-maintained README.md.
  *
  *   GITHUB_TOKEN=... npx tsx scripts/build-readme.ts
  *
@@ -29,7 +29,6 @@ import {
   renderTicketSvg,
 } from '../server/svgGenerators.ts';
 import { outlineText } from '../server/outlineText.ts';
-import { buildReadme } from '../server/readme.ts';
 import { PROFILE_CONFIG } from '../src/config/profile.ts';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -121,7 +120,7 @@ async function main() {
   };
 
   for (const [name, svg] of Object.entries(svgs)) write(`assets/${name}.svg`, outlineText(svg));
-  write('README.md', buildReadme({ username, profile, repos: repos.repos, contributions, updatedAt: new Date() }));
+  // Keep the hand-maintained profile README while refreshing the SVG assets.
 }
 
 main().catch((err) => {

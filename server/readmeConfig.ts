@@ -23,7 +23,6 @@ export const README_CONFIG = {
   links: {
     github: 'https://github.com/tridipdas357-design',
     email: 'mailto:tridipdas357@gmail.com',
-    // TODO: replace with your real profile URL, e.g. https://www.linkedin.com/in/<your-handle>
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/tridip-das-b51107373',
   },
 };
