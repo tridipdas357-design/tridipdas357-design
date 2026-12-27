@@ -2,11 +2,11 @@
 
 # 👋 Hey, I’m Tridip Das!
 
-### Backend Developer · Full-Stack Explorer · Problem Solver
+### Full-Stack Explorer · Problem Solver
 
 *Building APIs, solving DSA challenges, and turning ideas into working projects.*
 
-**Scroll down to explore my tech stack, watch my contribution snake, and see my GitHub activity!** ↓
+**Scroll down to explore my tech stack and see my GitHub activity!** ↓
 
 </div>
 
