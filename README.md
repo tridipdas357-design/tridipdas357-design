@@ -52,11 +52,11 @@ Public commit contributions over the past year.
 
 | Repository | Contributions |
 | --- | ---: |
-| [tridipdas357-design/tridipdas357-design](https://github.com/tridipdas357-design/tridipdas357-design) | 15 |
-| [tridipdas357-design/MediVault](https://github.com/tridipdas357-design/MediVault) | 6 |
 | [tridipdas357-design/KRISHICONNECT](https://github.com/tridipdas357-design/KRISHICONNECT) | 6 |
+| [tridipdas357-design/MediVault](https://github.com/tridipdas357-design/MediVault) | 6 |
+| [tridipdas357-design/tridipdas357-design](https://github.com/tridipdas357-design/tridipdas357-design) | 6 |
 | [tridipdas357-design/quickbite](https://github.com/tridipdas357-design/quickbite) | 4 |
-| [tridipdas357-design/portfolio](https://github.com/tridipdas357-design/portfolio) | 3 |
+| [tridipdas357-design/ESSENTIALS](https://github.com/tridipdas357-design/ESSENTIALS) | 3 |
 <!-- contributions:end -->
 
 
