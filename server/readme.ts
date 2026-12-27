@@ -94,6 +94,13 @@ ${projectRows}
 
 <br />
 
+## 🐍 Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tridipdas357-design/tridipdas357-design/output/github-contribution-grid-snake-dark.svg" />
+  <img alt="Snake eating the GitHub contribution graph" src="https://raw.githubusercontent.com/tridipdas357-design/tridipdas357-design/output/github-contribution-grid-snake.svg" />
+</picture>
+
 ## Contribution Activity · ${year}
 
 <div align="center">
