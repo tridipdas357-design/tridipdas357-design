@@ -29,6 +29,7 @@ import {
   renderTicketSvg,
 } from '../server/svgGenerators.ts';
 import { outlineText } from '../server/outlineText.ts';
+import { updateContributed } from './update-contributed.ts';
 import { PROFILE_CONFIG } from '../src/config/profile.ts';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -120,7 +121,7 @@ async function main() {
   };
 
   for (const [name, svg] of Object.entries(svgs)) write(`assets/${name}.svg`, outlineText(svg));
-  // Keep the hand-maintained profile README while refreshing the SVG assets.
+  await updateContributed(root, username);
 }
 
 main().catch((err) => {
